@@ -2,7 +2,10 @@
   "name": "temp-npm-dependency-showcase",
   "version": "1.0.0",
   "private": true,
-  "description": "A showcase manifest with 150 commonly used npm dependencies.",
+  "description": "A minimal app showing process uptime, with 150 direct npm dependencies.",
+  "scripts": {
+    "start": "node server.js"
+  },
   "dependencies": {
     "@types/node": "*",
     "@types/react": "*",

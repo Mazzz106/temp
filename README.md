@@ -1,5 +1,5 @@
-# Temporary npm dependency showcase
+# Uptime timer
 
-This repository lists 150 direct npm dependencies in `package.json`. The lockfile records their resolved versions and dependency graph.
+Run `npm start` and open <http://localhost:3000>. The page displays how long the server process has been running.
 
-The packages are references managed by npm; `node_modules` is intentionally not committed. Run `npm ci` to install them.
+The app uses Node's built-in HTTP server and browser APIs. The 150 direct npm dependencies are included in `package.json` as requested; `package-lock.json` records their resolved dependency graph. `node_modules` is intentionally not committed.
